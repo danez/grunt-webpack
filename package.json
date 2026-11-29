@@ -50,7 +50,7 @@
     "globals": "17.14.0",
     "grunt": "1.6.3",
     "prettier": "3.10.1",
-    "vite": "8.3.8",
+    "vite": "8.4.0",
     "vitest": "5.1.2",
     "webpack": "5.113.0",
     "webpack-dev-server": "6.1.0"
