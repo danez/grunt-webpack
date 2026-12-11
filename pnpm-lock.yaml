@@ -238,8 +238,8 @@ importers:
         specifier: 5.113.0
         version: 5.113.0(lightningcss@1.33.0)(postcss@8.5.34)
       webpack-dev-server:
-        specifier: 6.2.0
-        version: 6.2.0(supports-color@8.1.1)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
+        specifier: 6.2.1
+        version: 6.2.1(supports-color@8.1.1)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
 
 packages:
 
@@ -3467,8 +3467,8 @@ packages:
     resolution: {integrity: sha512-5H3Tce2GfzWbcr9VnSqyak2whFaONw4BdmI5BDnMXold4qSlCFd64XaMQESRh2vkDKmdUkv6rUo17UvZ9f9nXw==}
     engines: {node: '>=10.13.0'}
 
-  webpack-dev-middleware@8.7.1:
-    resolution: {integrity: sha512-YAragnD6ShuWfgmwPZSi8pdajh4daVMRG6tBG13f7+s0Ql9JItfAV2BCERGRp9uOIMGrOlc9s2bPeCk1Mw4ypA==}
+  webpack-dev-middleware@8.7.3:
+    resolution: {integrity: sha512-Rk9dTUCxzW99jDwT7RahPGYfxTn2WBYBJ2ZUsIGmz70DsRK9v4Hi4N1g/OjiglacgDUJb2yi+8P1Xm8gESet/g==}
     engines: {node: '>= 20.9.0'}
     peerDependencies:
       webpack: ^5.101.0
@@ -3476,8 +3476,8 @@ packages:
       webpack:
         optional: true
 
-  webpack-dev-server@6.2.0:
-    resolution: {integrity: sha512-LJ1SFroh10Myxl3cw47Hh7bE8jRO2xS84cpaaeMfvbG3BtyEo6OGtJgeOxvVcNbYNyekTzAusjSM7lHGk/jQKw==}
+  webpack-dev-server@6.2.1:
+    resolution: {integrity: sha512-T1XD1PprDHlhu0E8LbXqtcOYUEB/hAyd5KkasDu+JAYyDVNF2VWDfSAKLJqThXycs1prID+jYPqk5ha+DtBtOw==}
     engines: {node: '>= 22.15.0'}
     hasBin: true
     peerDependencies:
@@ -7325,7 +7325,7 @@ snapshots:
     dependencies:
       graceful-fs: 4.2.12
 
-  webpack-dev-middleware@8.7.1(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34)):
+  webpack-dev-middleware@8.7.3(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34)):
     dependencies:
       memfs: 4.80.1
       mime-db: 1.54.0
@@ -7337,7 +7337,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  webpack-dev-server@6.2.0(supports-color@8.1.1)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34)):
+  webpack-dev-server@6.2.1(supports-color@8.1.1)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34)):
     dependencies:
       '@types/bonjour': 3.5.13
       '@types/connect-history-api-fallback': 1.5.4
@@ -7357,11 +7357,12 @@ snapshots:
       launch-editor: 2.14.2
       open: 11.0.4
       p-retry: 9.0.0
+      parseurl: 1.3.3
       schema-utils: 4.8.6(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
       selfsigned: 5.5.0
       serve-index: 1.9.2(supports-color@8.1.1)
       tinyglobby: 0.2.17
-      webpack-dev-middleware: 8.7.1(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
+      webpack-dev-middleware: 8.7.3(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.34))
       ws: 8.23.1
     optionalDependencies:
       webpack: 5.113.0(lightningcss@1.33.0)(postcss@8.5.34)
