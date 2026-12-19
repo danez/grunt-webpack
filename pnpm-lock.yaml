@@ -238,8 +238,8 @@ importers:
         specifier: 5.113.0
         version: 5.113.0(lightningcss@1.33.0)(postcss@8.5.35)
       webpack-dev-server:
-        specifier: 6.3.0
-        version: 6.3.0(supports-color@8.1.1)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.35))
+        specifier: 6.4.0
+        version: 6.4.0(supports-color@8.1.1)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.35))
 
 packages:
 
@@ -3352,8 +3352,8 @@ packages:
       webpack:
         optional: true
 
-  webpack-dev-server@6.3.0:
-    resolution: {integrity: sha512-+BSXKJGskKTGNgfQpn2JhKYEaYXZlNgSvWyMWMRBMGT1+wM0TJLLj4qci+rylOyzcTuPF6bYfvX8IlFmVR6Ieg==}
+  webpack-dev-server@6.4.0:
+    resolution: {integrity: sha512-UEaFXSrSUEhWuAxYGTKOQmnuKaZzqP1VHGd7ke7gO2XRdu6CVcl1CxWyGom/E70GCwtNuEOtPkMaAjiTx9wRnw==}
     engines: {node: '>= 22.15.0'}
     hasBin: true
     peerDependencies:
@@ -7048,7 +7048,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  webpack-dev-server@6.3.0(supports-color@8.1.1)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.35)):
+  webpack-dev-server@6.4.0(supports-color@8.1.1)(webpack@5.113.0(lightningcss@1.33.0)(postcss@8.5.35)):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6
