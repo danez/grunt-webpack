@@ -52,7 +52,7 @@
     "prettier": "3.10.3",
     "vite": "8.4.4",
     "vitest": "5.1.2",
-    "webpack": "5.114.0",
+    "webpack": "5.114.1",
     "webpack-dev-server": "6.4.1"
   },
   "dependencies": {
