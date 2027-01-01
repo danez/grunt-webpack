@@ -3437,8 +3437,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.23.3:
-    resolution: {integrity: sha512-ezVYJPCegmCKBHT601xMRCmEkPIfkpOPwDjbAtrqG2JTYl5BlJgC5EUDoHRCq81oSMoqA0Tr0S4pns1xtL+PSg==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -7064,7 +7064,7 @@ snapshots:
       schema-utils: 4.8.7(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))
     optionalDependencies:
       webpack: 5.114.5(lightningcss@1.33.0)(postcss@8.5.35)
-      ws: 8.23.3
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -7090,7 +7090,7 @@ snapshots:
       serve-index: 1.9.2(supports-color@8.1.1)
       watchpack: 2.8.1
       webpack-dev-middleware: 8.9.0(webpack@5.114.5(lightningcss@1.33.0)(postcss@8.5.35))
-      ws: 8.23.3
+      ws: 8.23.4
     optionalDependencies:
       webpack: 5.114.5(lightningcss@1.33.0)(postcss@8.5.35)
     transitivePeerDependencies:
@@ -7201,7 +7201,7 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.23.3: {}
+  ws@8.23.4: {}
 
   wsl-utils@1.0.1:
     dependencies:
